@@ -17,6 +17,7 @@ Welcome to the lotto wiki!
 Calculate how many times the number is included in winning number.  
 Represent it as arrary   
 + winningNumTimes[45]  
++ weeks
 ---
 ## Function
 + getWinningNumber(weeks)
