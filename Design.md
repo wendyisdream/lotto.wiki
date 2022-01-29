@@ -20,6 +20,6 @@ Represent it as arrary
 ---
 ## Function
 + getWinningNumber(weeks)
-- weeks : how many weeks 
+  - weeks : how many weeks 
 + calculateSummary
 
