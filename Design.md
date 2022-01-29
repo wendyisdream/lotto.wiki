@@ -23,4 +23,5 @@ Represent it as arrary
 + getWinningNumber(weeks)
   - weeks : how many weeks 
 + calculateSummary
++ setWeeks : LottoInput
 
