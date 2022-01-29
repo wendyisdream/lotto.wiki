@@ -5,6 +5,7 @@ Welcome to the lotto wiki!
 1. Layout Design
 2. Component Design
 3. Database Design
+4. Funtion Design
 ---
 ## Layout
 ![Image](https://github.com/wendyisdream/lotto/blob/main/design/layout.png "Layout")
@@ -16,5 +17,9 @@ Welcome to the lotto wiki!
 Calculate how many times the number is included in winning number.  
 Represent it as arrary   
 + winningNumTimes[45]  
-
+---
+## Function
++ getWinningNumber(weeks)
+- weeks : how many weeks 
++ calculateSummary
 
