@@ -13,8 +13,8 @@ Welcome to the lotto wiki!
 ![Image](https://github.com/wendyisdream/lotto/blob/main/design/component.png "Component")
 ---
 ## Database
-Calculate how many times the number is included in winning number.
-Represent it as arrary 
-winningNumTimes[45]
+Calculate how many times the number is included in winning number.  
+Represent it as arrary   
+winningNumTimes[45]  
 
 
