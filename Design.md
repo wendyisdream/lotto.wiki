@@ -2,13 +2,9 @@ Welcome to the lotto wiki!
 
 # Design
 ## Work Flow
-1. Layout Design
-2. Component Design
-3. Database Design
-4. Funtion Design
----
-## Layout
-![Image](https://github.com/wendyisdream/lotto/blob/main/design/layout.png "Layout")
+1. Layout & Component Design
+2. Database Design
+3. Funtion Design
 ---
 ## Component
 ![Image](https://github.com/wendyisdream/lotto/blob/main/design/component.png "Component")
@@ -20,8 +16,8 @@ Represent it as arrary
 + weeks
 ---
 ## Function
-+ getWinningNumber(weeks)
++ getWinningNumber(weeks) --> App.vue
   - weeks : how many weeks 
 + calculateSummary
-+ setWeeks : LottoInput
++ setWeeks --> LottoInput 
 
