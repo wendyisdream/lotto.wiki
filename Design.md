@@ -15,6 +15,6 @@ Welcome to the lotto wiki!
 ## Database
 Calculate how many times the number is included in winning number.  
 Represent it as arrary   
-winningNumTimes[45]  
++ winningNumTimes[45]  
 
 
